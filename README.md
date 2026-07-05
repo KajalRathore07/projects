@@ -1,2 +1,2 @@
 # projects
-This is My portfolio made by using Html5,css3 and bootstrap5 
+This is My project made by using Html5,css3 and bootstrap5 
