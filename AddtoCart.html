@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova - Add to Cart</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap.min.css" >
+  <link rel="stylesheet" href="addtocart.css" >
+</head>
+<body>
+
+  <!-- Top Announcement -->
+  <div class="top-strip text-center py-2">
+    Free Shipping on orders above ₹999 | Welcome to CartNova
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white cartnova-navbar sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <span class="brand-cart">Cart</span><span class="brand-nova">Nova</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Checkout</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="#" class="btn cart-btn-nav">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Header -->
+  <section class="cart-hero py-5">
+    <div class="container">
+      <div class="cart-hero-box text-center">
+        <h1 class="cart-title">Your Shopping Cart</h1>
+        <p class="cart-subtitle mb-0">
+          Review your selected products before checkout
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section class="cart-section pb-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Cart Items 1 -->
+        <div class="col-lg-8">
+          <div class="cart-card p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+              <h3 class="section-title mb-0">Cart Items</h3>
+              <span class="cart-count">2 Items</span>
+            </div>
+
+            <!-- Cart Item 1 -->
+            <div class="cart-item border-0 pb-0">
+              <div class="row align-items-center g-3">
+                <div class="col-md-2 col-4">
+                  <div class="product-img-box">
+                    <img src="WhatsApp Image 2026-06-29 at 5.09.38 PM.jpeg" alt="Nike Shoes" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-md-4 col-8">
+                  <h5 class="product-name">Nike Shoes</h5>
+                  <p class="product-category mb-1">Fashion</p>
+                  <span class="stock-status">In Stock</span>
+                </div>
+                <div class="col-md-2 col-4">
+                  <p class="label-mobile">Price</p>
+                  <h6 class="product-price mb-0">₹3,499</h6>
+                </div>
+                <div class="col-md-2 col-4">
+                  <p class="label-mobile">Qty</p>
+                  <div class="qty-box text-center">1</div>
+                </div>
+                <div class="col-md-2 col-4 text-md-end">
+                  <p class="label-mobile">Total</p>
+                  <h6 class="product-total mb-2">₹3,499</h6>
+                  <a href="#" class="remove-link">Remove</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+            <!-- Cart Item 2 -->
+            <div class="cart-item">
+              <div class="row align-items-center g-3">
+                <div class="col-md-2 col-4">
+                  <div class="product-img-box">
+                    <img src="61ftG19NACL._AC_SL1500_.jpg" alt="Smart Watch" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-md-4 col-8">
+                  <h5 class="product-name">Smart Watch</h5>
+                  <p class="product-category mb-1">Accessories</p>
+                  <span class="stock-status">In Stock</span>
+                </div>
+                <div class="col-md-2 col-4">
+                  <p class="label-mobile">Price</p>
+                  <h6 class="product-price mb-0">₹2,999</h6>
+                </div>
+                <div class="col-md-2 col-4">
+                  <p class="label-mobile">Qty</p>
+                  <div class="qty-box text-center">1</div>
+                </div>
+                <div class="col-md-2 col-4 text-md-end">
+                  <p class="label-mobile">Total</p>
+                  <h6 class="product-total mb-2">₹2,999</h6>
+                  <a href="#" class="remove-link">Remove</a>
+                </div>
+              </div>
+            </div>
+
+            
+
+          <!-- Continue Shopping -->
+          <div class="cart-action-box mt-4 d-flex flex-wrap gap-3">
+            <a href="#" class="btn continue-btn">← Continue Shopping</a>
+            <a href="#" class="btn update-btn">Update Cart</a>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="col-lg-4">
+          <div class="summary-card p-4 sticky-summary">
+            <h3 class="section-title mb-4">Order Summary</h3>
+
+            <!-- Coupon -->
+            <div class="coupon-box mb-4">
+              <label class="form-label summary-label">Coupon Code</label>
+              <div class="input-group">
+                <input type="text" class="form-control coupon-input" placeholder="Enter coupon">
+                <button class="btn apply-btn" type="button">Apply</button>
+              </div>
+            </div>
+
+            <!-- Summary Rows -->
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span>₹6,498</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span>₹99</span>
+            </div>
+            <div class="summary-row">
+              <span>Discount</span>
+              <span class="discount-text">- ₹200</span>
+            </div>
+            <div class="summary-row">
+              <span>Tax</span>
+              <span>₹150</span>
+            </div>
+
+            <div class="summary-total">
+              <span>Total</span>
+              <span>₹6,548</span>
+            </div>
+
+            <a href="#" class="btn checkout-btn w-100 mt-4">Proceed to Checkout</a>
+
+            <div class="secure-box mt-4">
+              <p class="mb-2 secure-title">Secure Checkout</p>
+              <p class="secure-text mb-0">
+                Your payment information is processed securely with CartNova.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h4 class="footer-brand">
+            <span class="brand-cart">Cart</span><span class="brand-nova">CartNova</span>
+          </h4>
+          <p class="footer-text">
+            CartNova is your modern shopping destination for electronics, fashion, and lifestyle essentials.
+          </p>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">Shop</h6>
+          <ul class="footer-links">
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-heading">Newsletter</h6>
+          <p class="footer-text">Subscribe to get latest offers and updates.</p>
+          <div class="input-group footer-input-group">
+            <input type="email" class="form-control" placeholder="Enter your email">
+            <button class="btn footer-btn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-line">
+
+      <div class="text-center footer-bottom">
+        <p class="mb-0">© 2026 CartNova. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
